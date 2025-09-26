@@ -1,0 +1,7 @@
+{
+  "name": "AI Voice Changer",
+  "description": "A powerful voice modulation application that allows users to record or upload audio and apply various real-time effects. Features include manual adjustments for pitch and speed, audio export, and a clean, modern user interface with dark mode support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
